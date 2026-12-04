@@ -1130,6 +1130,64 @@ dialog .eyebrow{font-family:var(--cond);letter-spacing:.12em}
 .oc-arr{align-self:center;font-style:normal;font-size:26px;color:var(--accent);line-height:1}
 @media(max-width:900px){.oc-cols{grid-template-columns:minmax(0,1fr)}.oc-col{padding-top:0}.oc-col::before,.oc-col::after,.oc-top::after{display:none}.oc-sh{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.oc-top{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding-bottom:0}.oc-top>.oc-me,.oc-top>.oc-side{grid-column:1;padding-left:0}.oc-arr{display:none}.oc-col{border-left:3px solid var(--accent);padding-left:8px}}
 
+/* retention, giving day, coverage, governance */
+.gd-wrap{max-width:340px;margin:0 auto}.gd-wrap svg{width:100%;height:auto}.gd-lab{display:block;font-family:var(--cond);letter-spacing:.04em;margin-bottom:4px}#gd-r{width:100%;accent-color:var(--accent)}
+.cv{text-align:center}.cvp,.cvb{display:inline-block;width:13px;height:13px;border-radius:50%;vertical-align:middle}.cvp{background:var(--accent)}.cvb{border:2px solid var(--accent);background:#fff}
+.st{font-family:var(--cond);font-size:12.5px;padding:1px 8px;border:1px solid var(--line);white-space:nowrap}.st.g{background:var(--green-pale);color:var(--green)}.st.a{background:var(--amber-pale);color:var(--amber)}.st.r{background:var(--red-pale);color:var(--red)}
+.peer td small,.peer th small{font-family:var(--cond);color:var(--muted)}
+
+/* org chart v2: reporting line and partner offices */
+.oc-top{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;gap:0;padding-bottom:16px}
+.oc-top>.oc-box{width:min(380px,100%);text-align:center}.oc-top>.oc-me,.oc-top>.oc-boss{grid-column:1}
+.oc-boss{border-top-color:var(--accent-dk);background:#fff}.oc-link{display:block;width:2px;height:16px;background:var(--accent)}
+.oc-nb{margin:0 0 8px;font-size:13.5px;color:var(--muted)}
+
+/* How I lead: lighter weight */
+#ex-lead .give-out{font-weight:400;font-size:16px;color:var(--ink)}
+#ex-lead .give b,#ex-lead .gpsb b,#ex-serve .sv b,#ex-flow .flow-sum b{font-weight:600}
+#ex-lead .lead-h h3,#ex-serve h3,#ex-flow h3{font-weight:400}
+#ex-lead .give b{font-weight:400;color:var(--accent-dk);font-size:19px}
+#ex-lead .gpsb b{font-weight:400;color:var(--accent-dk);font-size:15px}
+#ex-serve .sv b{font-weight:400;color:var(--accent-dk);font-size:16px}
+/* Executive grouped sub-index */
+.subbar .subnav.two{display:block;overflow:visible}
+.subnav.two .gl,.subnav.two .il{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px}
+.subnav.two .gl{padding:2px 0 5px}
+.subnav.two .il{padding:4px 8px;background:var(--pale);border-radius:3px;margin-bottom:5px}
+.subnav.two .gbtn{border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);padding:4px 11px;font-size:13.5px;border-bottom:1px solid var(--line)}
+.subnav.two .gbtn:hover{border-color:var(--accent);color:var(--accent)}
+.subnav.two .gbtn[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.subnav.two .gbtn.gnext{border-style:dashed;border-color:var(--accent);color:var(--accent)}
+.subnav.two .gbtn.gnext[aria-selected=true]{color:#fff}
+.subnav.two .il button{padding:4px 9px 3px;font-size:13.5px}
+.subnav.two .il button[hidden]{display:none}
+.ddg{display:block;padding:6px 12px 2px;font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.03em;border-top:1px dotted var(--line)}
+.ddg:first-child{border-top:0}
+#tabdrop{max-height:78vh;overflow-y:auto}
+.ixg ol .ixgl{padding:7px 6px 1px;font-size:12.5px;font-weight:700;color:var(--accent)}
+@media(max-width:700px){.subbar .subnav.two{overflow:visible}.subnav.two .gl,.subnav.two .il{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.subnav.two button{flex-shrink:0;white-space:nowrap}}
+/* Event forecast and what is next */
+.ev-ctl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 18px;margin:6px 0 10px}
+.ev-ctl label{font-family:var(--cond);font-size:14px;display:flex;justify-content:space-between;gap:8px}
+.ev-ctl output{color:var(--accent);font-weight:700}
+.ev-ctl input{width:100%}
+.ev-big{font-size:15.5px;margin:0 0 6px}.ev-big strong{font-size:30px;color:var(--accent);margin-right:6px}
+.ev-list{list-style:none;padding:0;margin:0 0 6px}
+.ev-list li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dotted var(--line);padding:4px 0;font-size:14px}
+.ev-list b{color:var(--accent);white-space:nowrap}
+.nx-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:8px 0}
+.nx-box{border:1px solid var(--line);border-top:3px solid var(--accent);background:#fff;padding:10px 14px}
+.nx-box header{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px dotted var(--line);margin-bottom:6px}
+.nx-box h4{margin:0;font-size:16px;color:var(--accent)}.nx-box header small{color:var(--muted)}
+.nx-box p{margin:4px 0;font-size:14px}.nx-to{color:var(--muted);font-size:13px}
+.nx-l{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:3px}
+.nx-l li{display:grid;grid-template-columns:52px 1fr;gap:2px 8px;font-size:13.5px;align-items:baseline}
+.nx-l li>span{color:var(--accent);font-weight:700}
+.nx-l li small{grid-column:2;color:var(--muted)}
+.nx-l .linkbtn{text-align:left}
+@media(max-width:1000px){.nx-grid{grid-template-columns:1fr}.ev-ctl{grid-template-columns:1fr}}
+.ev-ctl>div{min-width:0}
+
 </style>
 </head>
 <body>
@@ -1157,7 +1215,7 @@ dialog .eyebrow{font-family:var(--cond);letter-spacing:.12em}
 <main class="wrap">
 <section class="panel" id="overview" role="tabpanel" aria-labelledby="t-overview"></section>
 <section class="panel on" id="exec" role="tabpanel" aria-labelledby="m-exec">
- <div class="ph"><div><p class="eyebrow">Executive</p><h2>How I lead, and the briefing for the Director of Academy Advancement</h2></div><p>How I would work with the team first, then the answer, what to check, who decides, what could go wrong and what the forecast allows. Each figure shows where it comes from.</p></div>
+ <div class="ph"><div><p class="eyebrow">Executive</p><h2>Executive view for the Director of Academy Advancement: six areas of duty, and what is next</h2></div><p>Pick an area above and then a section under it. The six areas are leading the team and units, the forecast and results, data and reports, AI and models, risk and readiness, and decisions. The last group, What is next, lists the coming week, month, quarter and year by report cadence. Each figure shows where it comes from.</p></div>
  <div class="card lead" id="ex-lead"></div>
  <div class="card" id="ex-flow"></div>
  <div class="card" id="ex-serve"></div>
@@ -1280,7 +1338,10 @@ const GROUPS = [
  ['people', 'Developing staff', 'A drive to develop staff to the greatest heights of achievement and professional success']
 ];
 const EXTRA = {overview:['Overview', ''], exec:['Executive', 'E'], report:['Printable report', 'R']};
-const subNo = (pid, i) => { const g = GROUPS.findIndex(x => x[0] === pid) + 1; return g ? g + '.' + (i + 1) : (EXTRA[pid][1] || '') + (i + 1); };
+/* Executive sections grouped by area of duty. Numbers in each list are the stable positions in SUBS.exec, so links keep working. */
+const EXG = [['Lead the team and units', [0, 14, 15, 16]], ['Forecast and results', [1, 17, 6, 18, 22]], ['Data, reports and workflow', [8, 2, 12, 9]], ['AI and models', [13, 19, 20, 21]], ['Risk and readiness', [5, 3, 11]], ['Decisions and governance', [4, 7]], ['What is next', [23, 10]]];
+const EXORD = EXG.flatMap(g => g[1]), exGrp = k => EXG.findIndex(g => g[1].includes(k));
+const subNo = (pid, i) => { if (pid === 'exec') return 'E' + (EXORD.indexOf(i) + 1); const g = GROUPS.findIndex(x => x[0] === pid) + 1; return g ? g + '.' + (i + 1) : (EXTRA[pid][1] || '') + (i + 1); };
 const grpLab = pid => { const g = GROUPS.findIndex(x => x[0] === pid) + 1; return g ? g + ' · ' + GROUPS[g - 1][1] : EXTRA[pid][0]; };
 const EXK = {};
 
@@ -1921,8 +1982,8 @@ const GIVE = {
   ask: ['Is this donor on someone else’s list?', 'Which number is the right one?', 'Will the report be there on Monday?'],
   put: [['Six readiness gates before any number goes up', 'exec', 3], ['Sources, owners and refresh times for every figure', 'exec', 8], ['Counting rules written once, and a duplicate check on households', 'exec', 3], ['A monthly tie-out of the CRM to the ledger', 'exec', 3]],
   meas: () => dpLv('Readiness gates passing', GATES.filter(g => g.st === 'pass').length / GATES.length, GRN, GATES.filter(g => g.st === 'pass').length + ' of ' + GATES.length) + dpTx('Reports on schedule', 'Target 95%, baseline set in days 1 to 30'),
-  me: 'Tell me when a number looks wrong. I trace it the same day and write the answer into the data dictionary.'},
- coord: {n: 'Steady coordination', line: 'Every handoff has an owner and a date, and no household is asked twice',
+  me: 'Tell me when a number looks wrong. I would look into it with Advancement Services and note the answer in the data dictionary.'},
+ coord: {n: 'Steady coordination', line: 'Every handoff has an owner and a date, and a check so a household is not asked twice',
   ask: ['Who has the next move?', 'Can I ask this household now?', 'What does my unit owe the others this week?'],
   put: [['Six handoffs from prospect to stewardship, each with an owner and a target', 'exec', 0], ['One ask to a household in any five days', 'annual', 3], ['Overlapping constituencies, with one unit leading each', 'strat', 1], ['A RACI for every decision', 'exec', 4]],
   meas: () => dpLv('Handoffs on track', hCount.good / HAND.length, GRN, hCount.good + ' of ' + HAND.length) + dpTx('Households held back from a second ask', '41 in the year-end appeal'),
@@ -1959,12 +2020,12 @@ const SERVE = {
   week: ['The acknowledgment queue, with the oldest first', 'The impact-report calendar a week ahead', 'The names of donors with an ask coming'], none: ['Wait for a list from another unit', 'Learn about an ask after it has gone out'], link: ['prog', 1]},
  fg: {n: 'Family Giving', who: 'Family giving staff and parent volunteers', get: 'One ask a year for each family, with the overlap check done for you', off: 'Wondering whether a family has already been asked',
   week: ['The parent list, checked against the other appeals', 'Progress to the family goal, by class', 'A thank-you list before the spring ask'], none: ['Check two systems before a send', 'Ask a family that Major Gifts is already visiting'], link: ['annual', 3]},
- as: {n: 'Advancement Services and Finance', who: 'The partners who keep the records', get: 'Definitions agreed once and written down, and requests that arrive with the reason behind them', off: 'One-off report requests with no purpose',
+ as: {n: 'Partner offices: Advancement Services and Finance', who: 'Partners outside my five units, reached through the Director of Academy Advancement', get: 'Definitions agreed once and written down, and requests that arrive with the reason behind them', off: 'One-off report requests with no purpose',
   week: ['One data dictionary, and a change log for it', 'Requests that name the decision they support', 'The monthly tie-out agenda a week ahead'], none: ['Answer the same question in three formats', 'Guess which number a report is meant to use'], link: ['exec', 8]}
 };
 const serveHtml = k => { const s = SERVE[k], u = UNITS.find(x => x.k === k);
  return `<p class="eyebrow">How I lead · what each team gets</p><h3 id="dlg-title">${esc(s.n)}</h3><p class="lede2">For ${esc(s.who.toLowerCase())}. ${esc(s.get)}.</p>
- ${dpTwo(dpBox('Each week you get', `<ul class="plain">${s.week.map(w => `<li>${esc(w)}</li>`).join('')}</ul>`), dpBox('You no longer have to', `<ul class="plain">${s.none.map(w => `<li>${esc(w)}</li>`).join('')}</ul>`, 'me'))}
+ ${dpTwo(dpBox('Each week you get', `<ul class="plain">${s.week.map(w => `<li>${esc(w)}</li>`).join('')}</ul>`), dpBox('Less time spent on', `<ul class="plain">${s.none.map(w => `<li>${esc(w)}</li>`).join('')}</ul>`, 'me'))}
  <div class="rx-two"><div class="rx-box"><h4>How you tell me it is not working</h4><p>In the monthly one-to-one, in the monthly pulse, or in a message on any day. I read every reply and answer it.</p></div><div class="rx-box"><h4>How I measure it</h4><p>A service measure for this team, agreed with its director in the first 30 days, such as the time from a request to an answer. ${pvs('asm')}</p></div></div>
  <p style="margin-top:10px"><button class="linkbtn" data-go="${s.link[0]}" data-sub="${s.link[1]}">Open the working view</button>${u ? ` <button class="linkbtn" data-open="unit:${u.k}">Open the unit</button>` : ''}</p>
  <p class="note">${pv('asm')} This is my proposal. Each unit director would shape it with me, and I would change it when the team says it is not helping.</p>`; };
@@ -1972,12 +2033,12 @@ EXK.serve = serveHtml;
 
 /* Render */
 $('#ex-lead').innerHTML = `<div class="lead-h"><p class="eyebrow">How I lead</p><h3>Service to the team, not authority over it</h3></div>
- <div class="lead-top"><p class="lede">The strongest operational leaders make colleagues’ work easier. I would give the Office of Academy Resources three things, so fundraisers can spend their time on what they do best, building relationships with donors.</p>
+ <div class="lead-top"><p class="lede">I want to make my colleagues’ work easier. I would hope to offer the Office of Academy Resources three things, so fundraisers can spend more of their time on what they do best, building relationships with donors.</p>
  <blockquote class="mine"><p>My leadership approach is grounded in service to the team rather than authority over it. I believe the strongest operational leaders are those who make colleagues’ work easier, providing clear visibility, reliable systems, and steady coordination so that fundraisers can focus on what they do best: building relationships with donors.</p><p>I would bring an analytics-driven operating rhythm to the Office of Academy Resources, helping teams monitor progress, streamline handoffs, and ensure that every step, from prospect identification to stewardship, runs seamlessly. I see my role as helping colleagues succeed, not standing above them.</p><p>This platform gives me an aerial view of the whole operation. It makes opportunities easy to spot and lets me give the team clear, timely direction.</p></blockquote></div>
  <div class="give3">${['vis', 'sys', 'coord'].map(k => `<button class="give" data-open="give:${k}">${IC[k]}<b>${GIVE[k].n}</b><span>${esc(GIVE[k].line)}</span><small>Select to see what it looks like</small></button>`).join('')}</div>
 <h4 class="rx-h">The system informs, and people decide</h4>
- <div class="gps">${[['Accountable for the route', 'I own the plan, the goals and the calendar, and I say early when a date will move.', 'strat', 0], ['Visibility into the traffic', 'The pipeline, the pace line and the proposal clock show what is slowing us before we commit.', 'major', 1], ['Green and red lights', 'Every report uses the same three words, On track, Watch and Act now.', 'exec', 2], ['Risks before we commit', 'A risk register and six readiness gates come before any number goes up or any ask goes out.', 'exec', 3], ['People decide', 'Each decision has one named seat that decides, and the rest advise. The system informs.', 'exec', 4]].map(g => `<button class="gpsb" data-go="${g[2]}" data-sub="${g[3]}"><b>${g[0]}</b><small>${esc(g[1])}</small></button>`).join('')}</div>
-  <div class="give-out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v14m0 0l-6-6m6 6l6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg><p>Fundraisers spend their time with donors, and every step from prospect identification to stewardship runs seamlessly.</p></div>`;
+ <div class="gps">${[['Accountable for the route', 'I would keep the plan, the goals and the calendar current with the team, and say early when a date may move.', 'strat', 0], ['Visibility into the traffic', 'The pipeline, the pace line and the proposal clock show what is slowing us before we commit.', 'major', 1], ['Green and red lights', 'Every report uses the same three words, On track, Watch and Act now.', 'exec', 2], ['Risks before we commit', 'A risk register and six readiness gates are checked before a number goes up or an ask goes out.', 'exec', 3], ['People decide', 'Each decision has one named seat that decides, and the others advise. The system informs.', 'exec', 4]].map(g => `<button class="gpsb" data-go="${g[2]}" data-sub="${g[3]}"><b>${g[0]}</b><small>${esc(g[1])}</small></button>`).join('')}</div>
+  <div class="give-out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v14m0 0l-6-6m6 6l6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg><p>The aim is that fundraisers spend more of their time with donors, and each step from prospect identification to stewardship runs smoothly.</p></div>`;
 
 $('#ex-flow').innerHTML = `<h3>From prospect identification to stewardship: seven steps, six handoffs</h3>
  <p class="sub">Each handoff has a sender, a receiver, a target and a reading. Select a handoff for what travels with it and how I make it easier. ${pv('asm')}</p>
@@ -1985,9 +2046,9 @@ $('#ex-flow').innerHTML = `<h3>From prospect identification to stewardship: seve
  <p class="flow-sum"><b>${hCount.good} on track, ${hCount.warn} to watch, ${hCount.bad} to act on.</b> ✓ On track · ! Watch · ✕ Act now. Stewardship feeds the next ask, so renewals, upgrades and gift plan introductions return to the first step. ${pv('mod')} ${pv('samp')}</p>`;
 
 $('#ex-serve').innerHTML = `<h3>What each team gets from me</h3>
- <p class="sub">Six teams, and for each one what arrives every week and what it no longer has to do. Select a team for the detail. ${pv('asm')}</p>
- <div class="serve">${Object.entries(SERVE).map(([k, s]) => `<button class="sv" data-open="serve:${k}"><b>${esc(s.n)}</b><span>${esc(s.get)}</span><small>Off your plate: ${esc(s.off.charAt(0).toLowerCase() + s.off.slice(1))}</small></button>`).join('')}</div>
- <h4 class="rx-h">How I will know it is working</h4>
+ <p class="sub">Five teams and the partner offices. For each, what I would hope to provide every week, and the work I would aim to take off their plate. Select a team for the detail. ${pv('asm')}</p>
+ <div class="serve">${Object.entries(SERVE).map(([k, s]) => `<button class="sv" data-open="serve:${k}"><b>${esc(s.n)}</b><span>${esc(s.get)}</span><small>Aim to reduce: ${esc(s.off.charAt(0).toLowerCase() + s.off.slice(1))}</small></button>`).join('')}</div>
+ <h4 class="rx-h">How I would know it is working</h4>
  <div class="exnums sv4">
   <div class="exn"><strong>${pct(DEVP.oneOnOne)}</strong><span>One-to-ones held</span><small>Target ${pct(DEVP.oneT)} ${pvs('samp')}</small></div>
   <div class="exn"><strong>${DEVP.pulse} of 5</strong><span>Team pulse</span><small>Monthly, anonymous ${pvs('samp')}</small></div>
@@ -2908,7 +2969,7 @@ function mlBuild(seed, n, kind) {
  const cut = Math.floor(rows.length * .75), tr = X.slice(0, cut), te = X.slice(cut), ytr = y.slice(0, cut), yte = y.slice(cut), m = mlFit(tr, ytr), sc = te.map(x => mlP(m, x)), a = mlAuc(yte, sc), base = yte.reduce((s, v) => s + v, 0) / yte.length;
  const ord = sc.map((v, i) => i).sort((p, q) => sc[q] - sc[p]), top = ord.slice(0, Math.max(1, Math.floor(ord.length / 10))), lift = (top.reduce((s, i) => s + yte[i], 0) / top.length) / (base || 1);
  const cal = [0, 1, 2, 3, 4].map(k => { const g = ord.slice(Math.floor(k * ord.length / 5), Math.floor((k + 1) * ord.length / 5)); return [g.reduce((s, i) => s + sc[i], 0) / g.length, g.reduce((s, i) => s + yte[i], 0) / g.length]; });
- return {m, auc: a, base, lift, cal, n: rows.length, ntr: cut, nte: te.length, te, rawte: rows.slice(cut), sc, ord, cols};
+ return {m, auc: a, base, lift, cal, yte, n: rows.length, ntr: cut, nte: te.length, te, rawte: rows.slice(cut), sc, ord, cols};
 }
 const MLG = mlBuild(5101, 4000, 'give'), MLL = mlBuild(6202, 4000, 'lapse');
 const mlWhy = (M, i, up) => { const x = M.te[i], c = x.map((v, j) => [j, M.m.w[j] * v]).sort((a, b) => up ? b[1] - a[1] : a[1] - b[1]).slice(0, 2); return c.map(([j]) => MLPH[j][x[j] > 0 ? 1 : 0]).join(' and '); };
@@ -2954,7 +3015,7 @@ const AIU = [
  ['Forecast simulation', 'Simulation', 'Runs the year thousands of times to show the range', 'I read the range with the unit directors', 'The model and its assumptions are on the page', 'Live on sample data'],
  ['Contact report summaries', 'Language model', 'Drafts a three-line summary of a long visit note', 'The officer approves the summary', 'Runs only in an Academy-approved system, and no donor data goes to public tools', 'Days 61 to 90'],
  ['Research brief drafts', 'Language model', 'Drafts a one-page brief from approved public sources', 'The researcher checks every source', 'Each claim carries its link, and unsourced claims are dropped', 'By June 30'],
- ['Duplicate household matching', 'Fuzzy matching', 'Suggests records that may be the same household', 'Advancement Services decides each merge', 'No automatic merges, and every merge is logged', 'Days 31 to 60'],
+ ['Duplicate household matching', 'Fuzzy matching', 'Suggests records that may be the same household', 'Advancement Services decides each merge, and I ask through the Director of Academy Advancement', 'No automatic merges, and every merge is logged', 'Days 31 to 60'],
  ['Gift and ledger anomalies', 'Anomaly detection', 'Flags unusual gifts and ledger differences for review', 'Gift Services reviews each flag', 'Thresholds agreed with Finance, and every flag closed with a reason', 'Days 31 to 60']
 ];
 const aiCard = () => `<div class="card" id="aiuse"><h3>Where AI and machine learning help, and where a person decides</h3>
@@ -2974,7 +3035,7 @@ const UW = {
  dr: {does: 'Thanks every donor well and on time, reports on what gifts made possible, and runs the events that bring donors back to campus.', leads: 'Acknowledgments, impact reports, recognition and donor events', week: 'The acknowledgment queue, oldest first', month: 'The impact-report calendar a week ahead', gets: [['Gift Services', 'Every gift, as it posts'], ['Major Gifts', 'The donors with an ask coming']], gives: [['Annual Giving', 'Thank-you timing so the next appeal lands well'], ['Major Gifts', 'Stewardship news before each visit']], partners: 'Gift Services, Communications, faculty and students', decides: 'Thank-you content, event plans and the impact-report calendar', up: 'A donor complaint, a recognition request outside policy or a late acknowledgment', me: 'I watch the acknowledgment time and make sure thanks goes out before the next ask'},
  fg: {does: 'Builds a lasting relationship with current families, with one ask a year and a clear path to larger giving.', leads: 'Current families and the parent volunteers who ask them', week: 'The parent list, checked against the other appeals', month: 'Progress to the family goal, by class', gets: [['Advancement Services', 'The parent list with the overlap check done'], ['Admission and the Dean’s office', 'Family events and timing']], gives: [['Major Gifts', 'Families who reach the six-figure line, with the family’s agreement'], ['Annual Giving', 'Families who become alumni parents']], partners: 'Parent volunteers, Admission, the Dean’s office', decides: 'The family ask, the volunteer asks and the timing in the fall', up: 'A family already in a Major Gifts conversation', me: 'I keep one ask a year for each family and settle any overlap the same day'}
 };
-const OCSH = [['Advancement Services', 'Records, gift processing, lists and the data dictionary'], ['Prospect research', 'One-page briefs and capacity and affinity'], ['Finance', 'Ledger tie-out and gift acceptance'], ['Communications', 'Appeals, impact stories and the web']];
+const OCSH = [['Advancement Services', 'Gift records, lists and reports'], ['Finance', 'The ledger and gift acceptance'], ['Prospect research', 'Briefs on capacity and affinity'], ['Communications', 'Appeals and impact stories']];
 const ocGroup = a => { const m = new Map(); a.forEach(s => m.set(s, (m.get(s) || 0) + 1)); return [...m]; };
 EXK.uwork = k => { const u = UNITS.find(v => v.k === k), w = UW[k];
  return `<p class="eyebrow">How the unit works · ${u.filled} of ${u.total} positions filled</p><h3 id="dlg-title">${esc(u.n)}</h3><p class="muted">${esc(u.dir)} ${pvs('asm')}</p><p>${esc(w.does)}</p>
@@ -2984,17 +3045,143 @@ EXK.uwork = k => { const u = UNITS.find(v => v.k === k), w = UW[k];
  ${dpBox('What I do for this unit', `<p>${esc(w.me)}.</p>`, 'me')}
  <p style="margin-top:10px"><button class="linkbtn" data-open="unit:${k}">Open the team and skills</button> <button class="linkbtn" data-open="serve:${k}">Open what the team gets from me</button></p>
  <p class="note">${pv('asm')} This is my proposal for how each unit works. The directors would shape it with me in the first 30 days.</p>`; };
+
+const CVT = ['Monday list', 'Proposals', 'Visits and calls', 'Appeals and sends', 'Thank-yous', 'Events'];
+const CV = {mg: ['P', 'P', 'P', '', '', 'B'], ag: ['B', '', '', 'P', 'B', 'P'], gp: ['B', 'B', 'P', '', '', ''], dr: ['B', '', 'B', 'B', 'P', 'P'], fg: ['', '', 'B', 'P', 'B', 'B']};
+const cvOk = CVT.every((t, j) => UNITS.some(u => CV[u.k][j] === 'P') && UNITS.some(u => CV[u.k][j] === 'B'));
+const coverTbl = () => `<div class="card" id="backup"><h3>Who covers for whom</h3><p class="sub">When someone is out, work does not stop. Each task has one unit that leads it and at least one that backs it up. ${pvs('asm')}</p><div class="scroll"><table class="peer cover"><thead><tr><th>Unit</th>${CVT.map(t => `<th>${t}</th>`).join('')}</tr></thead><tbody>${UNITS.map(u => `<tr><th scope="row">${esc(u.n)}</th>${CV[u.k].map(c => `<td class="cv ${c}">${c === 'P' ? '<i class="cvp" title="Leads"></i>' : c === 'B' ? '<i class="cvb" title="Backs up"></i>' : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="note"><i class="cvp"></i> leads the work. <i class="cvb"></i> backs it up. ${cvOk ? 'Every task has a lead and at least one backup.' : ''}</p><div class="next"><b>What this means:</b> Any colleague can see who steps in for a task, so a vacation or an open position does not leave a donor waiting. I would confirm the pairs with each director in the first 30 days. <button class="linkbtn" data-go="exec" data-sub="14">Open the org chart</button></div><p class="note">${pv('asm')} The leads and backups are my proposal.</p></div>`;
+
+const WPS = [['Days 1 to 30', 'Meet each office with the Director of Academy Advancement', 'Write down who owns which number and what each report means'], ['Every request', 'One page, with the decision it supports', 'What we need, why, and by when'], ['Each month', 'A short meeting with the Director of Academy Advancement', 'Open requests and any difference between two systems'], ['Each quarter', 'Review what worked', 'Agree changes through the Director of Academy Advancement']];
+const WPC = [['Weekly', 'The Andover Fund raised to date, six-figure gifts closed, proposals past their target and acknowledgments on time', 'The same week last year, and the plan', 'Advancement Services, from the nightly gift records', 'The Director of Academy Advancement, as one page every Monday'], ['Monthly', 'The Andover Fund pace, donors and participation, retention, and the gift records against the ledger', 'The same month last year', 'Advancement Services and Finance, from the monthly tie-out', 'The Director of Academy Advancement and the unit directors. Open differences go on the monthly agenda'], ['Quarterly', 'Giving by program, donor retention, the pipeline by stage and progress on the goals', 'The same quarter last year, and the plan', 'Advancement Services and Finance', 'The Director of Academy Advancement, for the Head of School and the Trustees’ development committee']];
+const partnersCard = () => `<div class="card" id="partners"><h3>Working with Advancement Services and Finance, through the Director of Academy Advancement</h3>
+ <p class="sub">These offices are not part of my five units and I do not manage them. I would work through the Director of Academy Advancement, and compare every figure with the same period last year. ${pvs('asm')}</p>
+ <h4 class="rx-h">How I would work with them</h4>
+ <div class="oc-flow">${WPS.map((s, i) => `<div class="oc-step"><b>${esc(s[0])}</b><span><b>${esc(s[1])}.</b> ${esc(s[2])}</span></div>${i < 3 ? '<i class="oc-arr" aria-hidden="true">›</i>' : ''}`).join('')}</div>
+ <h4 class="rx-h">What I report, and what each figure is compared with</h4>
+ ${tbl(['How often', 'What I report', 'Compared with', 'The numbers come from', 'Goes to'], WPC.map(r => r.map(esc)))}
+ <div class="exnums sv4"><div class="exn"><strong>${money(AF.ytd)}</strong><span>Andover Fund raised to date</span><small>Last year at this point ${money(AF.ly)}, which is ${Math.round((AF.ytd / AF.ly - 1) * 100)}% ahead ${pvs('samp')}</small></div></div>
+ <p class="note">That is how each weekly line would read: this year, last year, and the difference.</p>
+ <div class="rx-two"><div class="rx-box me"><h4>When two numbers differ</h4><p>I do not pick one. I show the difference and the reason to the Director of Academy Advancement, and the office that owns the number corrects it.</p></div><div class="rx-box"><h4>What I ask for, and what I do not</h4><p>I ask for agreed definitions, a monthly tie-out and the figures on a schedule. I do not ask for access to run their work.</p></div></div>
+ <div class="next"><b>What this means:</b> The Director of Academy Advancement gets one set of figures, compared with last year, and the other offices keep their own responsibilities. In my first 30 days I would agree the definitions and the schedule with the Director. <button class="linkbtn" data-go="exec" data-sub="6">Open the fund what-if</button></div>
+ <p class="note">${pv('asm')} The cadence and the meetings are my proposal, to confirm with the Director of Academy Advancement. ${pv('samp')} Figures are sample data.</p></div>`;
 const orgChart = () => `<div class="card" id="orgc"><h3>How the five units work: the team and how work moves between them</h3>
  <p class="sub">Select a unit to see who it serves, its rhythm, where its work comes from and goes, and what goes up. ${pvs('samp')} ${pvs('asm')}</p>
- <div class="oc"><div class="oc-top"><div class="oc-box oc-me"><b>Director of Development</b><span>Chairs the weekly review, sets the rhythm for all five units</span></div><div class="oc-side"><div class="oc-box oc-dot"><b>Director of Academy Advancement</b><span>Decides at the third and fourth proposal tiers</span></div></div></div>
+ <div class="oc"><div class="oc-top"><div class="oc-box oc-boss"><b>Director of Academy Advancement</b><span>I report to this role. It decides at the third and fourth proposal tiers</span></div><i class="oc-link" aria-hidden="true"></i><div class="oc-box oc-me"><b>Director of Development</b><span>Chairs the weekly review and sets the rhythm for the five units</span></div></div>
  <div class="oc-cols">${UNITS.map(u => { const gs = ocGroup(u.staff); return `<div class="oc-col"><button class="oc-box oc-dir" data-open="uwork:${u.k}"><b>${esc(u.n)}</b><span>${esc(u.dir)}</span><small>${u.filled} of ${u.total} filled · How it works</small></button><div class="oc-staff">${gs.map(([s, n]) => `<div class="oc-box oc-st"><span>${esc(s)}${n > 1 ? ' <em>×' + n + '</em>' : ''}</span></div>`).join('')}${u.open ? '<div class="oc-box oc-open"><span>Open position</span></div>' : ''}</div></div>`; }).join('')}</div>
- <div class="oc-shared"><p class="oc-lab">Shared partners all five units rely on</p><div class="oc-sh">${OCSH.map(s => `<div class="oc-box oc-dot"><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join('')}</div></div></div>
+ <div class="oc-shared"><p class="oc-lab">Partner offices outside my five units</p><p class="oc-nb">I do not manage these offices. I work with them through the Director of Academy Advancement. <button class="linkbtn" data-go="exec" data-sub="16">Open how I would work with them</button></p><div class="oc-sh">${OCSH.map(s => `<div class="oc-box oc-dot"><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join('')}</div></div></div></div>
  <h4 class="rx-h">How work moves between the units</h4>
  <div class="oc-flow">${[['Annual Giving and Family Giving', 'First gifts, class and parent volunteers'], ['Major Gifts', 'Takes a donor at the six-figure line, with the family’s agreement for families'], ['Gift Planning', 'Talks with long-time donors about a plan'], ['Donor Relations', 'Thanks, reports and brings the donor back']].map((s, i) => `<div class="oc-step"><b>${s[0]}</b><span>${s[1]}</span></div>${i < 3 ? '<i class="oc-arr" aria-hidden="true">›</i>' : ''}`).join('')}</div>
  <p class="note">Donor Relations feeds back to Annual Giving and Major Gifts, so the next ask follows the thanks. One unit leads each group of donors and the overlap rule keeps them from asking over each other. <button class="linkbtn" data-go="strat" data-sub="1">Open the overlap rule</button></p>
  <div class="next"><b>What this means:</b> Each unit knows who it serves, where its work comes from and where it goes next, and what goes up. In the first 30 days I would walk each chart through with its director and change it where the team says it does not fit. <button class="linkbtn" data-go="exec" data-sub="4">Open who decides what</button></div>
  <p class="note">${pv('samp')} Team sizes follow the posting’s five units and about 25 positions. ${pv('asm')} Roles, partners and handoffs are my proposal, to confirm against Andover’s own structure.</p></div>`;
-document.getElementById('exec').insertAdjacentHTML('beforeend', orgChart());
+document.getElementById('exec').insertAdjacentHTML('beforeend', orgChart() + coverTbl() + partnersCard());
+
+/* ================= Donor retention, forecast check and giving day ================= */
+const RT = (() => { const r = rng(4242), sizes = {18: 1420, 19: 1510, 20: 1640, 21: 1880, 22: 1730, 23: 1560, 24: 1100, 25: 980, 26: 1020}, base = [0, .60, .72, .77, .80, .82], out = [];
+ for (let c = 18; c <= 26; c++) { let s = 1; const row = []; for (let k = 1; c + k <= 26; k++) { const y = c + k, rr = (base[Math.min(k, 5)] + (c <= 23 ? .02 : -.02) - (y === 24 ? .05 : y === 25 ? .02 : 0) + (r() - .5) * .02); s *= rr; row.push({k, y, r: rr, s}); } out.push({c, n: sizes[c], row}); } return out; })();
+const rtAvg = y => { const a = []; RT.forEach(o => o.row.forEach(x => { if (x.y === y) a.push(x.r); })); return a.reduce((s, v) => s + v, 0) / a.length; };
+const RTR = {r23: rtAvg(23), r24: rtAvg(24), r25: rtAvg(25), r26: rtAvg(26)};
+const rtNow = c => { const o = RT.find(x => x.c === c); return o.row.length ? Math.round(o.n * o.row[o.row.length - 1].s) : o.n; };
+const RTCAMP = RT.filter(o => o.c <= 23), rtCampN = RTCAMP.reduce((s, o) => s + o.n, 0), rtCampNow = RTCAMP.reduce((s, o) => s + rtNow(o.c), 0);
+const heat = v => `background:rgba(0,49,167,${(.08 + v * .5).toFixed(2)});color:${v > .55 ? '#fff' : 'var(--ink)'}`;
+const rtTable = () => `<div class="scroll"><table class="peer"><thead><tr><th>First-gift year</th><th>Donors</th>${[1, 2, 3, 4, 5, 6, 7, 8].map(k => `<th>Year ${k}</th>`).join('')}</tr></thead><tbody>${RT.map(o => `<tr><th scope="row">FY${o.c}${o.c <= 23 ? '' : ' <small>after</small>'}</th><td>${o.n.toLocaleString()}</td>${[1, 2, 3, 4, 5, 6, 7, 8].map(k => { const x = o.row[k - 1]; return x ? `<td style="${heat(x.s)}">${Math.round(x.s * 100)}%</td>` : '<td></td>'; }).join('')}</tr>`).join('')}</tbody></table></div>`;
+const rtLine = big => { const W = 640, H = big ? 300 : 170, L = 36, R = 14, T = 12, B = 28, pick = [18, 20, 22, 24], cols = [ACC, '#44b8f3', '#34507f', RED], X = k => L + (k - 1) / 7 * (W - L - R), Y = v => T + (1 - (v - .2) / .8) * (H - T - B);
+ return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Share of first-year donors still giving, by years since first gift">${[.2, .4, .6, .8, 1].map(v => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#dfe5f3"/><text x="${L - 4}" y="${Y(v) + 4}" font-size="10.5" text-anchor="end" fill="#55616a">${Math.round(v * 100)}%</text>`).join('')}${[1, 2, 3, 4, 5, 6, 7, 8].map(k => `<text x="${X(k)}" y="${H - 8}" font-size="10.5" text-anchor="middle" fill="#55616a">Yr ${k}</text>`).join('')}${pick.map((c, i) => { const o = RT.find(x => x.c === c), pts = o.row.map(x => `${X(x.k).toFixed(1)},${Y(x.s).toFixed(1)}`).join(' '); const last = o.row[o.row.length - 1]; return `<polyline points="${pts}" fill="none" stroke="${cols[i]}" stroke-width="2.2"/><text x="${X(last.k) + 5}" y="${Y(last.s) + 4}" font-size="10.5" font-weight="700" fill="${cols[i]}">FY${c}</text>`; }).join('')}</svg>`; };
+ENL['rt-line'] = ['Share of first-year donors still giving', () => rtLine(true)];
+const FB = ['Under $250', '$250 to $999', '$1,000 to $4,999', '$5,000 and up'], FN = [5200, 1900, 760, 240], FT = [[.600, .050, .005, 0, .345], [.070, .650, .060, .005, .215], [.010, .110, .680, .040, .160], [0, .020, .120, .760, .100]];
+const FM = FT.map((r, i) => r.map(p => Math.round(FN[i] * p))), fUp = FM.reduce((s, r, i) => s + r.reduce((a, v, j) => a + (j > i && j < 4 ? v : 0), 0), 0), fLapse = FM.reduce((s, r) => s + r[4], 0), fTot = FN.reduce((a, b) => a + b, 0);
+const flowTable = () => `<div class="scroll"><table class="peer"><thead><tr><th>Gave in FY25</th><th>Donors</th>${FB.map(b => `<th>${b}</th>`).join('')}<th>Did not give</th></tr></thead><tbody>${FM.map((r, i) => `<tr><th scope="row">${FB[i]}</th><td>${FN[i].toLocaleString()}</td>${r.map((v, j) => `<td style="${j === i ? 'font-weight:700;' : ''}${j > i && j < 4 ? 'background:rgba(47,111,79,.16);' : j === 4 ? 'background:rgba(180,35,24,.10);' : ''}">${v.toLocaleString()}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const retnCard = () => `<div class="card" id="retn"><div class="chead"><h3 style="margin:0">Where donors went after the campaign: retention and movement</h3><button class="enl" data-open="enl:rt-line">Enlarge</button></div>
+ <p class="sub">The first question after a campaign is how many of its donors are still giving. This is how I would answer it from Andover’s records. The figures here are sample data. ${pvs('samp')} ${pvs('asm')}</p>
+ <div class="exnums sv4"><div class="exn"><strong>${Math.round(RTR.r23 * 100)}%</strong><span>Retention in FY23, the last campaign year</span><small>Average across the cohorts then giving ${pvs('samp')}</small></div><div class="exn"><strong>${Math.round(RTR.r24 * 100)}%</strong><span>Retention in FY24, the first year after</span><small>A dip I built in as a scenario ${pvs('asm')}</small></div><div class="exn"><strong>${Math.round(RTR.r26 * 100)}%</strong><span>Retention in FY26</span><small>The rebuild in this scenario ${pvs('samp')}</small></div><div class="exn"><strong>${Math.round(rtCampNow / rtCampN * 100)}%</strong><span>Of campaign-era first-time donors still giving</span><small>${rtCampNow.toLocaleString()} of ${rtCampN.toLocaleString()} ${pvs('samp')}</small></div></div>
+ <h4 class="rx-h">Share of each first-gift year still giving</h4>${rtTable()}<p class="note">Cohorts FY18 to FY23 joined during the campaign. FY24 and later joined after it.</p><h4 class="rx-h">The shape, four cohorts</h4><div class="chart">${rtLine(false)}</div>
+ <h4 class="rx-h">Who moved between gift levels, FY25 to FY26</h4>${flowTable()}
+ <p class="note">${fUp.toLocaleString()} of ${fTot.toLocaleString()} donors moved up a level. ${fLapse.toLocaleString()} did not give, and ${Math.round(FM[0][4] / fLapse * 100)}% of those gave under $250 the year before. Green cells moved up, and red cells did not give. ${pv('samp')}</p>
+ <div class="next"><b>What this means:</b> Retention in the first two years after a first gift sets how many donors we keep, so I would aim the first calls there. In my first 30 days I would build this table from Andover’s records, so the campaign’s effect is measured and not guessed. <button class="linkbtn" data-open="ml:lapse">Open the lapse risk model</button></div>
+ <p class="note">${pv('asm')} The FY24 dip is a scenario. I do not have Andover’s own retention figures.</p></div>`;
+
+/* ---- forecast check: four methods tested on past seasons ---- */
+const BK = (() => { const r = rng(777), nm = r, yrs = []; for (let y = 15; y <= 26; y++) { const tot = 8.9e6 * Math.pow(1.042, y - 15) * (1 + (r() - .5) * .08), sh = CURVE[4] + (r() - .5) * .04; yrs.push({y, tot, sh, ytd: tot * sh}); }
+ const rows = []; for (let i = 3; i < yrs.length; i++) { const c = yrs[i], p = yrs[i - 1], m1 = c.ytd * (p.tot / p.ytd), m2 = c.ytd / CURVE[4], m3 = c.ytd * ([1, 2, 3].reduce((s, k) => s + yrs[i - k].tot / yrs[i - k].ytd, 0) / 3), m4 = (m1 + m2 + m3) / 3; rows.push({y: c.y, tot: c.tot, f: [m1, m2, m3, m4]}); }
+ const names = ['Last season’s pace', 'The average giving curve', 'The last three seasons’ pace', 'Ensemble of the three'], mape = names.map((_, j) => rows.reduce((s, x) => s + Math.abs(x.f[j] - x.tot) / x.tot, 0) / rows.length), bias = names.map((_, j) => rows.reduce((s, x) => s + (x.f[j] - x.tot) / x.tot, 0) / rows.length), rm = Math.sqrt(rows.reduce((s, x) => s + (x.f[3] - x.tot) ** 2, 0) / rows.length), inside = rows.filter(x => Math.abs(x.f[3] - x.tot) <= 1.2816 * rm).length; return {rows, names, mape, bias, rm, inside}; })();
+const bkBest = BK.mape.indexOf(Math.min(...BK.mape));
+const bkBars = big => { const W = 640, H = big ? 240 : 150, L = 190, R = 50, T = 10, B = 10, mx = Math.max(...BK.mape) * 1.15, rh = (H - T - B) / 4; return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Average forecast error for four methods, lower is better">${BK.names.map((n, i) => `<text x="${L - 8}" y="${T + i * rh + rh / 2 + 4}" font-size="12" text-anchor="end" fill="#1f2a30">${esc(n)}</text><rect x="${L}" y="${T + i * rh + 6}" width="${BK.mape[i] / mx * (W - L - R)}" height="${rh - 12}" fill="${i === bkBest ? GRN : '#8fa6d6'}"/><text x="${L + BK.mape[i] / mx * (W - L - R) + 6}" y="${T + i * rh + rh / 2 + 4}" font-size="12" font-weight="700" fill="#1f2a30">${(BK.mape[i] * 100).toFixed(1)}%</text>`).join('')}</svg>`; };
+ENL['bk-bars'] = ['Average forecast error, four methods, lower is better', () => bkBars(true)];
+const bktestCard = () => `<div class="card" id="bktest"><div class="chead"><h3 style="margin:0">Forecast check: how well would the methods have called past seasons?</h3><button class="enl" data-open="enl:bk-bars">Enlarge</button></div>
+ <p class="sub">A forecast earns trust by being tested on seasons it has not seen. Each method called the final Andover Fund total at the end of November, for ${BK.rows.length} past seasons, FY${BK.rows[0].y} to FY${BK.rows[BK.rows.length - 1].y}. The seasons are generated sample data. ${pvs('samp')} ${pvs('mod')}</p>
+ <div class="rx-two"><div><div class="chart">${bkBars(false)}</div></div><div>${tbl(['Method', 'Average error', 'Leans'], BK.names.map((n, i) => [esc(n), (BK.mape[i] * 100).toFixed(1) + '%', (BK.bias[i] >= 0 ? 'high by ' : 'low by ') + Math.abs(BK.bias[i] * 100).toFixed(1) + '%']))}</div></div>
+ <div class="exnums sv4"><div class="exn"><strong>${(BK.mape[bkBest] * 100).toFixed(1)}%</strong><span>Lowest average error</span><small>${esc(BK.names[bkBest])}, across ${BK.rows.length} seasons ${pvs('mod')}</small></div><div class="exn"><strong>${BK.inside} of ${BK.rows.length}</strong><span>Seasons inside the 80% range</span><small>Range is the ensemble plus or minus ${money(1.2816 * BK.rm)} ${pvs('mod')}</small></div></div>
+ <div class="next"><b>What this means:</b> The four methods land close together, so the choice of method matters less than showing the range next to the single number every month. With only ${BK.rows.length} seasons the range stays wide, and I would tighten it as real history is loaded in the first 30 days. <button class="linkbtn" data-go="exec" data-sub="6">Open the fund what-if</button></div>
+ <p class="note">${pv('samp')} These seasons follow a made-up trend and are not Andover’s history. ${pv('mod')} The range check here uses the same seasons that set the range, so it is a first test and not a proof.</p></div>`;
+
+/* ---- giving day: 24-hour dial ---- */
+const GD = (() => { const r = rng(2026), sl = []; for (let i = 0; i < 96; i++) { const h = i / 4; const g = (m, s, a) => a * Math.exp(-((h - m) ** 2) / (2 * s * s)); sl.push(Math.max(.02, g(0, 1.2, .5) + g(7.5, 1.1, .6) + g(12.2, 1.4, .9) + g(17.5, 1.5, .7) + g(21, 1.3, 1) + (r() - .5) * .06)); } const tot = sl.reduce((a, b) => a + b, 0), cum = []; sl.reduce((a, b, i) => (cum[i] = a + b, a + b), 0); return {sl, tot, cum, mx: Math.max(...sl)}; })();
+const GDN = {gifts: 1180, donors: 1040};
+const gdMarks = [['London 7 am', 2, '#34507f'], ['Eastern 7 am', 7, ACC], ['Hong Kong 7 pm', 6, '#44b8f3'], ['Pacific 7 am', 10, '#34507f'], ['Last reminder, Eastern 8 pm', 20, RED]];
+const gdDial = () => { const C = 150, r0 = 62, r1 = 138, pt = (a, r) => [C + r * Math.sin(a), C - r * Math.cos(a)]; return `<svg viewBox="0 0 300 300" role="img" aria-label="Sample gifts by quarter hour across a 24-hour giving day, midnight at top">${GD.sl.map((v, i) => { const a0 = i / 96 * 2 * Math.PI, a1 = (i + 1) / 96 * 2 * Math.PI - .01, rr = r0 + v / GD.mx * (r1 - r0), [x0, y0] = pt(a0, r0), [x1, y1] = pt(a1, r0), [x2, y2] = pt(a1, rr), [x3, y3] = pt(a0, rr); return `<path class="gd-s" data-i="${i}" d="M${x0.toFixed(1)} ${y0.toFixed(1)}L${x3.toFixed(1)} ${y3.toFixed(1)}A${rr.toFixed(1)} ${rr.toFixed(1)} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}L${x1.toFixed(1)} ${y1.toFixed(1)}A${r0} ${r0} 0 0 0 ${x0.toFixed(1)} ${y0.toFixed(1)}Z" fill="#8fa6d6"/>`; }).join('')}${[0, 6, 12, 18].map(h => { const a = h / 24 * 2 * Math.PI, [x, y] = pt(a, r0 - 12); return `<text x="${x.toFixed(1)}" y="${(y + 4).toFixed(1)}" font-size="11" text-anchor="middle" fill="#55616a">${h === 0 ? '12 am' : h === 12 ? '12 pm' : h === 6 ? '6 am' : '6 pm'}</text>`; }).join('')}${gdMarks.map(m => { const a = m[1] / 24 * 2 * Math.PI, [x, y] = pt(a, r1 + 4), [x2, y2] = pt(a, r1 + 12); return `<line x1="${x.toFixed(1)}" y1="${y.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${m[2]}" stroke-width="3"/>`; }).join('')}<text id="gd-c" x="150" y="146" font-size="22" text-anchor="middle" font-weight="700" fill="${ACC}">12:00</text><text id="gd-c2" x="150" y="166" font-size="11" text-anchor="middle" fill="#55616a">pm Eastern</text></svg>`; };
+const gdTime = i => { const h = Math.floor(i / 4), m = (i % 4) * 15, h12 = ((h + 11) % 12) + 1; return [`${h12}:${String(m).padStart(2, '0')}`, h < 12 ? 'am Eastern' : 'pm Eastern']; };
+const gdRead = i => { const [t, z] = gdTime(i), pc = GD.cum[i] / GD.tot; return `By ${t} ${z}, about ${Math.round(pc * 100)}% of the day’s gifts, or ${Math.round(GDN.gifts * pc).toLocaleString()} of ${GDN.gifts.toLocaleString()}.`; };
+const gdayCard = () => `<div class="card" id="gday"><h3>GivingTuesday and the PA Giving Day: the day by the quarter hour</h3>
+ <p class="sub">Alumni live in many time zones, so a single send time reaches only some of them. Move the slider to see how a day builds. The shape is a sample, and it is not an Andover result. ${pvs('samp')} ${pvs('mod')}</p>
+ <div class="rx-two"><div class="gd-wrap">${gdDial()}</div><div><label class="gd-lab" for="gd-r">Time of day, Eastern</label><input id="gd-r" type="range" min="0" max="95" value="48" aria-describedby="gd-out"><p class="wi-out" id="gd-out">${gdRead(48)}</p>
+ ${tbl(['Marker on the dial', 'Eastern time'], gdMarks.map(m => [esc(m[0]), gdTime(m[1] * 4).join(' ').replace(' Eastern', '')]))}<p class="note">Winter time. In March, the clock changes shift each marker by an hour.</p></div></div>
+ <div class="next"><b>What this means:</b> I would plan four sends around the markers, so London and Hong Kong alumni hear from us at their own morning. I would set the real times with Annual Giving and Communications. <button class="linkbtn" data-go="prog" data-sub="2">Open the calendar</button></div>
+ <p class="note">${pv('samp')} The shape and counts are made up to show the method. ${pv('asm')} I did not find a published Andover GivingTuesday result.</p></div>`;
+document.getElementById('exec').insertAdjacentHTML('beforeend', retnCard() + bktestCard());
+document.getElementById('season').insertAdjacentHTML('afterend', gdayCard());
+document.addEventListener('input', e => { if (e.target && e.target.id === 'gd-r') { const i = +e.target.value; document.getElementById('gd-out').textContent = gdRead(i); const [t, z] = gdTime(i); document.getElementById('gd-c').textContent = t; document.getElementById('gd-c2').textContent = z; document.querySelectorAll('.gd-s').forEach(p => p.setAttribute('fill', +p.dataset.i <= i ? ACC : '#8fa6d6')); } });
+document.querySelectorAll('.gd-s').forEach(p => p.setAttribute('fill', +p.dataset.i <= 48 ? ACC : '#8fa6d6'));
+
+/* ================= AI governance: ladder, release gate, model register, gates ================= */
+function mlPerm(M, seed) { const r = rng(seed), base = mlAuc(M.yte, M.sc), out = []; for (let j = 0; j < MLF.length; j++) { let d = 0; for (let t = 0; t < 5; t++) { const col = M.te.map(x => x[j]); for (let i = col.length - 1; i > 0; i--) { const k = Math.floor(r() * (i + 1)); [col[i], col[k]] = [col[k], col[i]]; } const sc = M.te.map((x, i) => mlP(M.m, x.map((v, q) => q === j ? col[i] : v))); d += base - mlAuc(M.yte, sc); } out.push([MLF[j], d / 5]); } return out.sort((a, b) => b[1] - a[1]); }
+const PERM = {gift: mlPerm(MLG, 31), lapse: mlPerm(MLL, 32)};
+function mlDec(M) { const n = M.ord.length, out = []; for (let k = 0; k < 10; k++) { const g = M.ord.slice(Math.floor(k * n / 10), Math.floor((k + 1) * n / 10)); out.push(g.reduce((s, i) => s + M.yte[i], 0) / g.length); } return out; }
+const MDEC = {gift: mlDec(MLG), lapse: mlDec(MLL)};
+const calGap = M => Math.max(...M.cal.map(c => Math.abs(c[0] - c[1])));
+const MR = [
+ {id: 'gift', n: 'Gift propensity', M: MLG, kind: 'Logistic regression', predicts: 'The chance a donor or prospect gives in the next year', use: 'Order the first calls', not: 'Deciding who is left out or who is thanked', fail: 'Favors people already close to the Academy', owner: 'Director of Development', cad: 'Every quarter'},
+ {id: 'lapse', n: 'Lapse risk', M: MLL, kind: 'Logistic regression', predicts: 'The chance a donor who gave last year does not renew', use: 'Order renewal calls and thank-yous', not: 'Cutting anyone from an appeal', fail: 'Flags donors who give late in the year but always renew', owner: 'Donor Relations', cad: 'Every month'},
+ {id: 'close', n: 'Proposal close chance', kind: 'Stage-weighted estimate', predicts: 'The chance an open proposal closes this year', use: 'Weighting the pipeline and the forecast', not: 'Judging an officer', metric: 'Weights written down and tested on closed proposals', fail: 'Too hopeful where a stage has little history', owner: 'Director of Major Gifts', cad: 'Every month'},
+ {id: 'fcst', n: 'Forecast simulation', kind: 'Monte Carlo ensemble', predicts: 'The range for the year’s Andover Fund total', use: 'Showing the range to leadership each month', not: 'Setting a goal on its own', metric: `Average error ${(BK.mape[3] * 100).toFixed(1)}% on sample seasons`, fail: 'Assumes this year follows past giving curves', owner: 'Director of Development', cad: 'Every month'},
+ {id: 'dupe', n: 'Duplicate household matching', kind: 'Fuzzy matching', predicts: 'Records that may belong to one household', use: 'Suggesting merges to Advancement Services', not: 'Merging automatically', metric: 'A person confirms every match and every merge is logged', fail: 'Joins relatives who share an address', owner: 'Advancement Services, a partner office', cad: 'Every month'}
+];
+const mrMetric = m => m.M ? `AUC ${m.M.auc.toFixed(2)}, top tenth ${m.M.lift.toFixed(1)} times` : m.metric;
+EXK.mcard = id => { const m = MR.find(v => v.id === id), pi = PERM[id], dc = MDEC[id];
+ return `<p class="eyebrow">Model card · ${esc(m.kind)}</p><h3 id="dlg-title">${esc(m.n)}</h3><p class="muted">Owner: ${esc(m.owner)}. Reviewed ${esc(m.cad.toLowerCase())}. ${pvs('mod')} ${pvs('asm')}</p>
+ ${dpTwo(dpBox('It predicts', `<p>${esc(m.predicts)}</p>`), dpBox('How well it works', `<p>${esc(mrMetric(m))}</p>`))}
+ ${dpTwo(dpBox('Use it to', `<p>${esc(m.use)}</p>`), dpBox('Never use it for', `<p>${esc(m.not)}</p>`, 'warn'))}
+ ${dpBox('Where it can go wrong, and what I watch', `<p>${esc(m.fail)}. I would check scores across groups every quarter and write down every change.</p>`, 'me')}
+ ${pi ? dpH('What moves the score most') + `<p class="muted">Drop in ranking quality when each feature is shuffled. A bigger drop means the model leans on it more.</p>` + pi.slice(0, 5).map(p => dpLv(p[0], Math.min(1, p[1] / Math.max(.001, pi[0][1])), ACC, p[1].toFixed(3))).join('') + dpH('Actual rate by score tenth, highest first') + dc.map((v, k) => dpLv('Tenth ' + (k + 1), v, k < 2 ? ACC : '#8fa6d6', pct(v))).join('') : ''}
+ <p class="note">${pv('mod')} Numbers come from sample records. ${pv('asm')} The owner, cadence and limits are my proposal.</p>`; };
+const mregCard = () => `<div class="card" id="mreg"><h3>Model register: every model that ranks, forecasts or flags</h3>
+ <p class="sub">Each model has an owner, a limit on where it is used and a way it can fail. Select a model for its card. ${pvs('mod')} ${pvs('asm')}</p>
+ ${tbl(['Model', 'Predicts', 'How well it works', 'Where it can fail', 'Owner', 'Card'], MR.map(m => [esc(m.n), esc(m.predicts), esc(mrMetric(m)), esc(m.fail), esc(m.owner), `<button class="linkbtn" data-open="mcard:${m.id}">Open card</button>`]))}
+ <div class="next"><b>What this means:</b> Before a score reaches a gift officer, it has an owner, a limit and a review date. I would add any new model to this register first. <button class="linkbtn" data-go="exec" data-sub="13">Open the models</button> <button class="linkbtn" data-go="exec" data-sub="21">Open the gates</button></div></div>`;
+/* ladder, release gate, feasibility */
+const LAD = [
+ ['Level 0', 'People only', 'Every ask, every thank-you, every decision about a donor', 'No tool is involved'],
+ ['Level 1', 'The tool suggests', 'Gift propensity scores, lapse alerts, duplicate matches', 'Reasons shown, and a person chooses'],
+ ['Level 2', 'The tool drafts, a person approves', 'Visit summaries, research briefs, first drafts of thank-you notes', 'The Release Gate below, and a named approver'],
+ ['Level 3', 'The tool acts alone', 'Not proposed for anything that touches a donor', 'Internal housekeeping only, and only with the Academy’s written approval']
+];
+const RGT = ['Every fact matches the record, with its source shown', 'Names, gift amounts and designations are right', 'The donor’s contact choices and any hold are respected', 'The owner of the relationship has read the tone', 'A named approver has signed', 'The version, date and approver are logged'];
+const FEAS = [['Technical', 'The models run on exports, so nothing changes in the database of record', 'On track'], ['Data', 'Definitions are agreed once, and the scores use only fields we can name', 'Watch'], ['People', 'Colleagues choose how to use a score. The owner of each model is named', 'Watch'], ['Cost', 'Built on existing tools, with time set aside from the first 90 days', 'On track'], ['Privacy', 'No protected attributes, no donor data in public tools, and an audit log', 'On track']];
+const ladderCard = () => `<div class="card" id="ladder"><h3>How far each tool may go, and the check before anything is sent</h3>
+ <p class="sub">The more a tool does by itself, the stronger the check. For anything that touches a donor I propose stopping at Level 2. ${pvs('asm')}</p>
+ ${tbl(['Level', 'What it means', 'Andover uses', 'Control'], LAD.map(r => r.map(esc)))}
+ <div class="rx-two"><div><h4 class="rx-h">The Release Gate: six checks before an AI-drafted message goes out</h4><ul class="chk">${RGT.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p class="note">Nothing is sent without a named approver.</p></div><div><h4 class="rx-h">Is it feasible here?</h4>${tbl(['Area', 'What I see', 'Status'], FEAS.map(r => [esc(r[0]), esc(r[1]), `<span class="st ${r[2] === 'On track' ? 'g' : 'a'}">${r[2]}</span>`]))}</div></div>
+ <div class="next"><b>What this means:</b> Colleagues can use the drafts and scores with confidence, because a person always decides. I would take this page to the Director of Academy Advancement and Counsel before any tool is used with real records. <button class="linkbtn" data-go="exec" data-sub="9">Open the automations</button> <button class="linkbtn" data-go="exec" data-sub="20">Open the model register</button></div>
+ <p class="note">${pv('asm')} The levels, checks and status words are my proposal, to confirm with the Academy’s technology office and Counsel.</p></div>`;
+/* gates */
+const gateChecks = M => [['Ranking quality of 0.75 or better', M.auc >= .75, M.auc.toFixed(2)], ['The top tenth gives at twice the average rate or better', M.lift >= 2, M.lift.toFixed(1) + ' times'], ['Predicted and actual within 10 points in every group', calGap(M) <= .10, Math.round(calGap(M) * 100) + ' points'], ['No protected attributes among the inputs', true, 'None used'], ['Reasons shown with every score', true, 'Built in']];
+const mgateCard = () => `<div class="card" id="mgate"><h3>Three gates before a model reaches a gift officer’s list</h3>
+ <p class="sub">A model moves forward only if it passes. At each gate the answer is one of four words. The checks below are run on the sample records. ${pvs('mod')} ${pvs('asm')}</p>
+ <div class="oc-flow">${[['Day 30', 'Baseline', 'Measure today’s hit rate on the current list, from Andover’s records'], ['Day 60', 'Shadow run', 'Score one segment, and compare it to the current list. No one changes their calls yet'], ['Day 90', 'Decision', 'Show the measured lift to the Director of Academy Advancement, and choose one of the four words']].map((s, i) => `<div class="oc-step"><b>${s[0]}: ${s[1]}</b><span>${s[2]}</span></div>${i < 2 ? '<i class="oc-arr" aria-hidden="true">›</i>' : ''}`).join('')}</div>
+ <p class="note"><b>Adopt</b> it as it is. <b>Revise</b> it and test again. <b>Defer</b> it until the data is ready. <b>Stop</b> it.</p>
+ <div class="rx-two">${[['Gift propensity', MLG], ['Lapse risk', MLL]].map(([n, M]) => { const c = gateChecks(M), ok = c.every(x => x[1]); return `<div><h4 class="rx-h">${n}: the day 90 checks on sample data</h4>${tbl(['Check', 'Result', 'Met'], c.map(x => [esc(x[0]), esc(x[2]), x[1] ? '<span class="st g">Yes</span>' : '<span class="st r">No</span>']))}<p class="note">${ok ? 'It meets all five, so on sample data I would adopt it. On Andover’s records the result could differ.' : `One check is not met, so I would revise it and test again. Because ${Math.round(M.base * 100)}% of these donors lapse, the best possible lift is about ${(1 / M.base).toFixed(1)} times, so I would also set a lower bar for this model.`}</p></div>`; }).join('')}</div>
+ <div class="next"><b>What this means:</b> A score has to earn its place on a gift officer’s list. If it does not beat the current list, we stop, and nothing is lost. <button class="linkbtn" data-open="mcard:gift">Open the gift propensity card</button></div>
+ <p class="note">${pv('mod')} Results are on sample records. ${pv('asm')} The thresholds are my starting point, and I would agree them with the unit directors.</p></div>`;
+document.getElementById('exec').insertAdjacentHTML('beforeend', ladderCard() + mregCard() + mgateCard());
 
 /* ================= Key numbers at the top of each section ================= */
 const KEYS = {
@@ -3207,6 +3394,128 @@ $('#rp-sum').insertAdjacentHTML('beforeend', `<h4>After the campaign</h4>${tbl([
 
 $('#rp-sum').insertAdjacentHTML('beforeend', `<h4>How the five units work</h4>${tbl(['Unit', 'Director', 'Positions', 'Serves', 'Work goes out to'], UNITS.map(u => [esc(u.n), esc(u.dir), u.filled + ' of ' + u.total, esc(UW[u.k].leads), esc(UW[u.k].gives.map(g => g[0]).join(', '))]))}`);
 
+$('#rp-sum').insertAdjacentHTML('beforeend', `<h4>Donor retention after the campaign</h4>${tbl(['Measure', 'Value'], [['Retention in FY23, the last campaign year', Math.round(RTR.r23 * 100) + '%'], ['Retention in FY24, the first year after', Math.round(RTR.r24 * 100) + '%'], ['Retention in FY26', Math.round(RTR.r26 * 100) + '%'], ['Campaign-era first-time donors still giving', Math.round(rtCampNow / rtCampN * 100) + '%']])}<h4>Forecast check</h4>${tbl(['Method', 'Average error'], BK.names.map((n, i) => [esc(n), (BK.mape[i] * 100).toFixed(1) + '%']))}<h4>Model register</h4>${tbl(['Model', 'Predicts', 'How well it works', 'Owner'], MR.map(m => [esc(m.n), esc(m.predicts), esc(mrMetric(m)), esc(m.owner)]))}<h4>How far each tool may go</h4>${tbl(['Level', 'What it means', 'Andover uses', 'Control'], LAD.map(r => r.map(esc)))}`);
+
+$('#rp-sum').insertAdjacentHTML('beforeend', `<h4>Working with Advancement Services and Finance</h4>${tbl(['How often', 'What I report', 'Compared with', 'The numbers come from', 'Goes to'], WPC.map(r => r.map(esc)))}`);
+
+/* ================= Event-driven forecast (why June is the biggest month) and What is next, by report cadence ================= */
+Object.assign(SRC, {
+ reun26: ['Reunions@Andover 2026: June 5 to 7, classes ending in 1s and 6s', 'https://www.andover.edu/events/reunions-andover-2026'],
+ reun25: ['Reunions@Andover 2025: June 6 to 8, classes ending in 0s and 5s', 'https://andover.edu/events/reunions-andover'],
+ reun24: ['Reunion Weekend 2024: June 7 to 9, classes ending in 4s and 9s', 'https://www.andover.edu/events/campus-reunions-andover-2023-2'],
+ andday26: ['Andover Day 2026: Saturday, June 6', 'https://www.andover.edu/events/andover-day-2026'],
+ comm26: ['Commencement 2026: Sunday, May 31', 'https://www.andover.edu/events/campus-commencement-2023'],
+ fambul: ['Andover Family Bulletin, May 21, 2026: make a gift in May in honor of your student’s class year', 'https://enews.andover.edu/newsletter/ahos/pb/05212026/index.html'],
+ cycle: ['Andover news: the five-year reunion cycle gives alumni an occasion to give back', 'https://www.andover.edu/news/2026/reunions-inspire-big-blue-philanthropy'],
+ kington: ['Andover news: Raynard Kington will conclude his seven-year tenure in 2027', 'https://www.andover.edu/news/2023/2023-commencement-2']
+});
+
+/* Model. Points are a share of the year's Andover Fund before scaling to 100%. Everything here is my assumption, to be replaced with Andover's own monthly receipts. */
+const EVB = [2.5, 2.5, 3, 3, 3.5, 4.5, 3, 3.5, 3.5, 4.5, 5, 4.5];           /* a normal month with no event */
+const EVD = {reun: 18, fye: 9, pag: 3.5};                                      /* slider defaults */
+const evPts = (o, k) => {                                                       /* k scales the event parts, 1 is the central case */
+ k = k || 1; const e = Array(12).fill(0), parts = Array.from({length: 12}, () => []);
+ const add = (m, v, lab) => { e[m] += v * k; parts[m].push([lab, v * k]); };
+ add(3, 1.5, 'Family Weekend'); add(5, 2, 'GivingTuesday'); add(5, 4, 'Year-end deadline'); add(8, o.pag, 'PA Giving Day'); add(10, 2.5, 'Spring family ask and Commencement');
+ add(10, o.reun * .25, 'Reunion class push'); add(11, o.reun * .75, 'Reunion weekend'); add(11, o.fye, 'Fiscal-year-end close'); add(11, 1, 'Andover Day');
+ const t = EVB.map((b, i) => b + e[i]), sum = t.reduce((a, b) => a + b, 0);
+ return {base: EVB, e, t, sum, share: t.map(v => v / sum), parts};
+};
+const evOpt = {...EVD};
+const evRemain = Math.max(0, AF.p50 - AF.ytd);
+const evMonthly = (o, k) => {                                                  /* Dec to Jun. Central case adds up to what is still to come in FY27. Other cases keep the same dollars per point. */
+ const wf = kk => evPts(o, kk).t.map((v, i) => i < 5 ? 0 : (i === 5 ? v * 28 / 31 : v)), c = wf(1), s = c.reduce((a, b) => a + b, 0), w = wf(k || 1);
+ return w.map(v => v / s * evRemain);
+};
+const evChart = big => {
+ const m = evPts(evOpt), W = 640, H = big ? 300 : 180, L = 36, R = 8, T = 14, B = 30, mx = .4, bw = (W - L - R) / 12, y = v => T + (1 - v / mx) * (H - T - B);
+ const cur = CURVE.map((c, i) => c - (i ? CURVE[i - 1] : 0));
+ return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Predicted share of the year's Andover Fund by month, with a normal month and the event lift stacked, and my earlier curve as a marker">
+ ${[0, .1, .2, .3, .4].map(v => `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="#d8dee9" stroke-dasharray="${v ? '2 3' : '0'}"/><text x="${L - 5}" y="${y(v) + 4}" font-size="11" text-anchor="end" fill="#55606b">${Math.round(v * 100)}%</text>`).join('')}
+ ${m.share.map((s, i) => { const b = EVB[i] / m.sum, x = L + i * bw + 6, w = bw - 12; return `<rect x="${x}" y="${y(b)}" width="${w}" height="${y(0) - y(b)}" fill="#9fb4de"/><rect x="${x}" y="${y(s)}" width="${w}" height="${Math.max(0, y(b) - y(s))}" fill="${ACC}"/><text x="${x + w / 2}" y="${y(s) - 4}" font-size="11" text-anchor="middle" fill="#1f2a30">${Math.round(s * 100)}%</text><text x="${x + w / 2}" y="${H - 12}" font-size="11.5" text-anchor="middle" fill="#1f2a30">${MON[i]}</text><line x1="${x - 2}" x2="${x + w + 2}" y1="${y(cur[i])}" y2="${y(cur[i])}" stroke="${AMB}" stroke-width="2.5"/>`; }).join('')}
+ </svg>`;
+};
+ENL['ev-chart'] = ['Predicted share of the Andover Fund by month: a normal month, the event lift, and my earlier curve', () => evChart(true)];
+
+const evJune = () => {
+ const m = evPts(evOpt), j = 11, s = m.sum, base = EVB[j] / s * 100, tot = m.share[j] * 100, cur = (CURVE[11] - CURVE[10]) * 100;
+ const lines = m.parts[j].map(p => `<li><span>${esc(p[0])}</span><b>${(p[1] / s * 100).toFixed(1)} points</b></li>`).join('');
+ return `<div class="ev-read"><p class="ev-big"><strong>${tot.toFixed(0)}%</strong> of the year lands in June in this model. My earlier curve had ${cur.toFixed(0)}%.</p>
+ <ul class="ev-list"><li><span>A normal month</span><b>${base.toFixed(1)} points</b></li>${lines}</ul>
+ <p class="note">About ${Math.round((tot - base) / tot * 100)}% of June comes from events and the June 30 deadline, and the rest is a normal month. ${pvs('asm')}</p></div>`;
+};
+const evTable = () => {
+ const a = evMonthly(evOpt, 1), lo = evMonthly(evOpt, .6), hi = evMonthly(evOpt, 1.4), m = evPts(evOpt);
+ return tbl(['Month', 'What drives it', 'Expected receipts', 'Range'], [5, 6, 7, 8, 9, 10, 11].map(i => { const ev = m.parts[i].map(p => p[0]).join(', ') || 'A normal month';
+  return [MON[i] + (i === 5 ? ' (from Dec 4)' : ''), esc(ev), money(a[i]), money(Math.min(lo[i], hi[i])) + ' to ' + money(Math.max(lo[i], hi[i]))]; }));
+};
+const evRefresh = () => {
+ const c = document.getElementById('ev-chart'), j = document.getElementById('ev-june'), t = document.getElementById('ev-tab'); if (!c) return;
+ c.innerHTML = evChart(false); j.innerHTML = evJune(); t.innerHTML = evTable();
+ [['ev-r', 'reun'], ['ev-f', 'fye'], ['ev-p', 'pag']].forEach(([id, k]) => { const o = document.getElementById(id + '-v'); if (o) o.textContent = evOpt[k].toFixed(1) + ' points'; });
+};
+const EVT = [
+ ['Family Weekend', 'Oct 16 to 18, 2026', 'Oct', 'doc', 'Published. Family giving is asked for around the weekend.'],
+ ['GivingTuesday', 'Dec 1, 2026', 'Dec', 'doc', 'A national day. Andover’s own day of giving is the PA Giving Day.'],
+ ['Calendar year-end deadline', 'Dec 31, 2026', 'Dec', 'doc', 'Tax-year gifts, stock and donor-advised funds.'],
+ ['PA Giving Day', 'Tue Mar 23, 2027, to confirm', 'Mar', 'asm', 'The 2026 day was Tuesday, March 24. The 2027 date is my reading.'],
+ ['Spring family ask', 'May 2027', 'May', 'doc', 'In 2026 families were asked to give in May in honor of the class year.'],
+ ['Commencement', '2027 date to confirm', 'May to Jun', 'asm', '2026 was Sunday, May 31.'],
+ ['Reunion Weekend', 'June 2027, date to confirm', 'May to Jun', 'asm', '2026 was June 5 to 7 for classes ending in 1s and 6s. The cycle that followed 0s and 5s makes 2027 the classes ending in 2s and 7s.'],
+ ['Andover Day and Abbot Day', 'June 2027, to confirm', 'Jun', 'asm', '2026 was June 5 and June 6.'],
+ ['Fiscal year closes', 'Jun 30, 2027', 'Jun', 'doc', 'Final gift counting and the Finance close.']
+];
+const eventsCard = () => `<div class="card" id="events"><div class="chead"><h3 style="margin:0">Why June is the biggest month, and what the events say about the rest of the year</h3><button class="enl" data-open="enl:ev-chart">Enlarge</button></div>
+ <p class="sub">June holds about a third of the year in my forecast curve. That curve is my assumption, because I do not have Andover’s own monthly receipts. This section tests the idea that events and the June 30 deadline cause it. ${pvs('asm')} ${pvs('mod')}</p>
+ <div class="exnums sv4"><div class="exn"><strong>${Math.round((CURVE[11] - CURVE[10]) * 100)}%</strong><span>June share in my curve</span><small>The next largest are May ${Math.round((CURVE[10] - CURVE[9]) * 100)}% and December ${Math.round((CURVE[5] - CURVE[4]) * 100)}% ${pvs('asm')}</small></div>
+ <div class="exn"><strong>3 events</strong><span>Fall in the last five weeks</span><small>In 2026 these were May 31, June 5 to 7 and June 6, then the June 30 close ${pvs('doc')}</small></div>
+ <div class="exn"><strong>${money(evRemain)}</strong><span>Still to come in FY27</span><small>Forecast ${money(AF.p50)} less ${money(AF.ytd)} received so far ${pvs('mod')}</small></div>
+ <div class="exn"><strong>5 years</strong><span>Of monthly receipts settle it</span><small>I would pull these in the first 30 days ${pvs('asm')}</small></div></div>
+ <h4 class="rx-h">Move the three sliders and watch June</h4>
+ <div class="ev-ctl"><div><label for="ev-r">Reunion lift <output id="ev-r-v">${EVD.reun.toFixed(1)} points</output></label><input id="ev-r" type="range" min="0" max="24" step=".5" value="${EVD.reun}"></div>
+ <div><label for="ev-f">Fiscal-year-end push <output id="ev-f-v">${EVD.fye.toFixed(1)} points</output></label><input id="ev-f" type="range" min="0" max="14" step=".5" value="${EVD.fye}"></div>
+ <div><label for="ev-p">PA Giving Day lift <output id="ev-p-v">${EVD.pag.toFixed(1)} points</output></label><input id="ev-p" type="range" min="0" max="8" step=".5" value="${EVD.pag}"></div></div>
+ <div class="rx-two"><div><div class="chart" id="ev-chart">${evChart(false)}</div><p class="note">Light blue is a normal month. Dark blue is the lift from events. The gold line is my earlier curve.</p></div><div id="ev-june">${evJune()}</div></div>
+ <h4 class="rx-h">Calendar of the events the model uses</h4>
+ ${tbl(['Event', 'Date', 'Month', 'Basis', 'Note'], EVT.map(e => [esc(e[0]), esc(e[1]), esc(e[2]), pv(e[3]), esc(e[4])]))}
+ <p class="note">Sources: ${[ 'reun26', 'reun25', 'reun24', 'andday26', 'comm26', 'pagn', 'fambul', 'cycle'].map(srcA).join(', ')}.</p>
+ <h4 class="rx-h">Expected receipts for the rest of FY27, by month</h4>
+ <div id="ev-tab">${evTable()}</div>
+ <p class="note">${pvs('mod')} The total is the forecast less the year to date. Months are split by the event model, and the range moves the event lift down 40% and up 40%. A normal month stays the same, so a smaller lift means less money arrives. Next year’s calendar (FY28) would be added as the Academy publishes it.</p>
+ <div class="rx-two">${dpBox('Three checks that settle it', `<ul class="chk"><li><span><strong>Reunion classes against everyone else.</strong> Split five years of June gifts by class. If reunion classes carry most of June above a normal month, the weekend drives it.</span></li><li><span><strong>Reunion years against each other.</strong> Compare FY23 to FY27. Years with milestone classes at 5, 25 and 50 should be stronger than years without.</span></li><li><span><strong>Day by day in June.</strong> Gifts bunched June 5 to 7 point to the weekend. Gifts bunched June 25 to 30 point to the deadline.</span></li></ul>`)}
+ ${dpBox('What I would change if the checks agree', `<ul class="chk"><li><span><strong>Mostly the deadline:</strong> start pledge reminders and a last-chance appeal in April, so gifts do not wait for June 30.</span></li><li><span><strong>Mostly Reunion:</strong> set class goals and class-agent calls in February, and track each class weekly.</span></li><li><span><strong>Both:</strong> keep two lines on the Monday view, one for each, and report them separately.</span></li></ul>`)}</div>
+ <div class="next"><b>What this means:</b> The June share is a result of how I set the curve. It is not a finding about Andover. Reunion Weekend, Andover Day and the June 30 close all fall in the same five weeks, so the idea is reasonable, and the three checks above would confirm it. Until then the Monday view compares actual receipts to the expected month in the table. <button class="linkbtn" data-go="exec" data-sub="23">Open what is next</button> <button class="linkbtn" data-go="prog" data-sub="2">Open the calendar</button></div>
+ <p class="note">${pv('asm')} The base month and each lift are my assumptions. The default sliders were set so June lands near my earlier curve, so they show what it would take, and they do not prove the cause. ${pv('doc')} Event dates marked to confirm are not yet published for 2027. Andover’s Head of School concludes a seven-year tenure in 2027 (${srcA('kington')}). I do not forecast any effect from that.</p></div>`;
+
+/* ---- What is next, by report cadence ---- */
+const nxtWin = [
+ ['This week', 'Every Monday, one page', 'The Andover Fund raised to date and the same week last year, proposals past their clock, and acknowledgments on time.', 'The Director of Academy Advancement', TODAY, new Date(TODAY.getTime() + 7 * DAY), 'Mon Dec 7'],
+ ['This month', 'Monthly report, early in the next month', 'Pace against last year, retention, and the gift records tied to the Finance ledger with $0 unexplained.', 'The Director of Academy Advancement and the unit directors', new Date(TODAY.getTime() + 8 * DAY), d('2026-12-31'), 'December report, first week of January'],
+ ['This quarter', 'Quarterly review', 'The forecast check against the model, the model gates, and a review with Advancement Services and Finance.', 'The Director of Academy Advancement', d('2027-01-01'), d('2027-03-31'), 'January to March'],
+ ['Rest of the year', 'Year-end close and next year’s plan', 'The year’s result against the goal, the event line against actual June receipts, and the FY28 plan with next year’s event calendar.', 'The Director of Academy Advancement, the Trustees’ committee', d('2027-04-01'), d('2027-06-30'), 'April to June 30']
+];
+const nxtItems = (a, b) => {
+ const r = [];
+ CAL.forEach((c, k) => { const x = d(c.date); if (x >= a && x <= b) r.push([x, 'cal:' + k, c.n, 'Calendar']); });
+ DEC.forEach(x => { const t = d(x.by); if (t >= a && t <= b) r.push([t, 'dec:' + x.id, x.t, 'Decision ' + x.id]); });
+ PRG.forEach(p => { const t = d(p.by); if (t >= a && t <= b) r.push([t, 'prg:' + p.id, p.next, p.n]); });
+ return r.sort((p, q) => p[0] - q[0]);
+};
+const nxtFmt = x => MONTHS_S[x.getMonth()] + ' ' + x.getDate();
+const MONTHS_S = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const nextCard = () => `<div class="card" id="nextcad"><h3>What is next, by report cadence</h3>
+ <p class="sub">Each row is a report with its own rhythm. Under it are the dated items from the calendar, the decisions and the programs that fall in that window, so the Director of Academy Advancement sees what is coming before it arrives. ${pvs('samp')} ${pvs('asm')}</p>
+ <div class="nx-grid">${nxtWin.map(w => { const it = nxtItems(w[4], w[5]); return `<section class="nx-box"><header><h4>${esc(w[0])}</h4><small>${esc(w[6])}</small></header>
+  <p><b>${esc(w[1])}</b><br>${esc(w[2])}</p><p class="nx-to">Goes to: ${esc(w[3])}</p>
+  <ol class="nx-l">${it.slice(0, 6).map(i => `<li><span>${nxtFmt(i[0])}</span><button class="linkbtn" data-open="${i[1]}">${esc(i[2])}</button><small>${esc(i[3])}</small></li>`).join('') || '<li><span></span><em>Nothing dated yet. I would fill this as the Academy publishes dates.</em></li>'}</ol>${it.length > 6 ? `<p class="note">${it.length - 6} more in the calendar.</p>` : ''}</section>`; }).join('')}</div>
+ <div class="next"><b>What this means:</b> I would send the Monday page first, since it is the one that changes decisions week to week. The monthly and quarterly reports use the same numbers, so each one can be checked against the last. The same-period-last-year column for each report is in the partner-office table. <button class="linkbtn" data-go="exec" data-sub="16">Open working with partner offices</button> <button class="linkbtn" data-go="exec" data-sub="10">Open the first-month decisions</button></div>
+ <p class="note">${pv('samp')} Dated items are the calendar and the sample decisions and programs, not Andover’s own plan. ${pv('asm')} The report days and recipients are my proposal, to confirm with the Director of Academy Advancement.</p></div>`;
+
+document.getElementById('exec').insertAdjacentHTML('beforeend', eventsCard() + nextCard());
+document.addEventListener('input', e => { const m = {'ev-r': 'reun', 'ev-f': 'fye', 'ev-p': 'pag'}[e.target && e.target.id]; if (m) { evOpt[m] = +e.target.value; evRefresh(); } });
+
+$('#rp-sum').insertAdjacentHTML('beforeend', `<h4>Why June is the biggest month</h4>${tbl(['Event', 'Date', 'Month', 'Basis'], EVT.map(e => [esc(e[0]), esc(e[1]), esc(e[2]), PROV[e[3]]]))}<p>In my model ${Math.round(evPts(evOpt).share[11] * 100)}% of the year lands in June. That share comes from my own assumptions about Reunion Weekend and the June 30 close, and it is not an Andover result. Expected receipts for the rest of FY27: ${[5, 6, 7, 8, 9, 10, 11].map(i => MON[i] + ' ' + money(evMonthly(evOpt, 1)[i])).join(', ')}.</p><h4>What is next, by report cadence</h4>${tbl(['Window', 'Report', 'What it shows', 'Goes to'], nxtWin.map(w => [esc(w[0]), esc(w[1]), esc(w[2]), esc(w[3])]))}`);
+
 /* ================= Key numbers: detail, recommendation and a way to reply ================= */
 const nk = id => { const k = KPI.find(r => r[0] === id); if (k) return {id, n: k[1], v: k[2], t: k[3], tr: k[4], ok: k[5], d: k[6], src: k[7], own: k[8]}; const q = KPI2.find(r => r[0] === id); return q ? {id, n: q[1], v: q[2], t: q[3], tr: null, ok: q[4], d: q[5], src: q[6], own: q[7]} : null; };
 const overT = PRO.filter(x => x.tier >= 1), noCon = PRO.filter(x => x.last > 30), weakH = HAND.filter(h => h.s !== 'good'), weakG = GATES.filter(g => g.st === 'watch');
@@ -3296,13 +3605,13 @@ dlg.addEventListener('close', () => { dlg.classList.remove('wide'); if (opener &
 
 /* ================= SUB-INDEX ================= */
 const SUBS = {
- exec:[['How I lead', ['ex-lead', 'ex-flow', 'ex-serve']], ['Briefing', ['ex-brief', 'ex-nums']], ['Sample reports', ['ex-reports']], ['Readiness gates', ['ex-gates']], ['Who decides what', ['ex-seats']], ['Risk register', ['ex-risk']], ['Fund what-if', ['ex-whatif']], ['Decision log', ['ex-dlog']], ['Data and analytics', ['ex-conn', 'ex-four']], ['Automations', ['autom']], ['First-month decisions', ['ex-dec']], ['Stress test', ['stress']], ['Workflow management', ['workflow']], ['Predictive and AI', ['afterc', 'propens', 'aiuse']], ['How the units work', ['orgc']]],
+ exec:[['How I lead', ['ex-lead', 'ex-flow', 'ex-serve']], ['Briefing', ['ex-brief', 'ex-nums']], ['Sample reports', ['ex-reports']], ['Readiness gates', ['ex-gates']], ['Who decides what', ['ex-seats']], ['Risk register', ['ex-risk']], ['Fund what-if', ['ex-whatif']], ['Decision log', ['ex-dlog']], ['Data and analytics', ['ex-conn', 'ex-four']], ['Automations', ['autom']], ['First-month decisions', ['ex-dec']], ['Stress test', ['stress']], ['Workflow management', ['workflow']], ['Predictive and AI', ['afterc', 'propens', 'aiuse']], ['How the units work', ['orgc']], ['Who covers whom', ['backup']], ['Working with partner offices', ['partners']], ['Donor retention', ['retn']], ['Forecast check', ['bktest']], ['AI levels and Release Gate', ['ladder']], ['Model register', ['mreg']], ['Model gates', ['mgate']], ['Event forecast', ['events']], ['What is next', ['nextcad']]],
  overview:[['At a glance', ['takeaways', 'kpis', 'scorecard-c']], ['Fiscal year', ['fycal']], ['Five units', ['units']], ['Posting map', ['dutymap']], ['Reporting cadence', ['rpt-cat']], ['KPIs and ROI', ['kpitree', 'roi']]],
  strat:[['Goals', ['goals']], ['Overlapping constituencies', ['overlap']], ['Constituents worldwide', ['geo']], ['Execution rhythm', ['rhythm']], ['Campaign readiness', ['readiness']], ['New ideas', ['ideas']], ['My plan', ['myplan-strat']]],
  annual:[['Andover Fund pace', ['afpace']], ['Segments', ['segs']], ['Volunteers', ['vol']], ['Appeals and overlap', ['appeals']], ['My plan', ['myplan-annual']]],
  major:[['Pipeline', ['pipe']], ['Proposal clock', ['clock']], ['Forecast', ['mgfc']], ['Coverage', ['cover']], ['Prospect research', ['prospect']], ['My plan', ['myplan-major']]],
  plan:[['Gift planning', ['gpl']], ['Organizational fundraising', ['org']], ['My plan', ['myplan-plan']]],
- prog:[['Program portfolio', ['prg']], ['Stewardship', ['stew']], ['Calendar', ['cal2', 'lanes', 'season']], ['Projects and portfolio', ['ppm']], ['My plan', ['myplan-prog']]],
+ prog:[['Program portfolio', ['prg']], ['Stewardship', ['stew']], ['Calendar', ['cal2', 'lanes', 'season']], ['Giving day', ['gday']], ['Projects and portfolio', ['ppm']], ['My plan', ['myplan-prog']]],
  people:[['Team', ['team']], ['Skills', ['skills']], ['Development plans', ['devp']], ['My plan', ['myplan-people']]],
  report:[['Summary', ['rp-sum']], ['Strategy and execution', ['rp-strat']], ['Annual giving', ['rp-annual']], ['Major gifts', ['rp-major']], ['Gift planning and funders', ['rp-plan']], ['Program management', ['rp-prog']], ['Developing staff', ['rp-people']], ['Risks and decisions', ['rp-risk']], ['Reporting cadence', ['rp-cad']], ['First 90 days', ['rp-play']], ['Method and sources', ['rp-meth']]]
 };
@@ -3317,15 +3626,20 @@ Object.entries(SUBS).forEach(([pid, subs]) => {
   else if (last !== null) c.dataset.sub = last;
  });
  const nav = document.createElement('div'); nav.className = 'subnav'; nav.dataset.panel = pid; nav.setAttribute('role', 'tablist'); nav.setAttribute('aria-label', 'Sections in this tab');
- nav.innerHTML = `<span class="sublab">${esc(grpLab(pid))}</span>` + subs.map((sb, i) => `<button role="tab" data-sub="${i}" aria-selected="${i === 0}"><b>${subNo(pid, i)}</b>${esc(sb[0])}</button>`).join('');
+ const btn = (sb, i, g) => `<button role="tab" data-sub="${i}"${g === undefined ? '' : ` data-g="${g}"`} aria-selected="${i === 0}"><b>${subNo(pid, i)}</b>${esc(sb[0])}</button>`;
+ if (pid === 'exec') {
+  nav.classList.add('two');
+  nav.innerHTML = `<div class="gl"><span class="sublab">${esc(grpLab(pid))}</span>${EXG.map((g, gi) => `<button class="gbtn${gi === EXG.length - 1 ? ' gnext' : ''}" data-grp="${gi}" aria-selected="${gi === 0}"><b>${gi === EXG.length - 1 ? '→' : gi + 1}</b>${esc(g[0])}</button>`).join('')}</div><div class="il">${EXORD.map(i => btn(subs[i], i, exGrp(i))).join('')}</div>`;
+ } else nav.innerHTML = `<span class="sublab">${esc(grpLab(pid))}</span>` + subs.map((sb, i) => btn(sb, i)).join('');
  nav.hidden = pid !== 'exec';
  $('#subbar').appendChild(nav);
- nav.addEventListener('click', e => { const b = e.target.closest('button[data-sub]'); if (b) fade(() => showSub(pid, +b.dataset.sub, true)); });
+ nav.addEventListener('click', e => { const b = e.target.closest('button[data-sub]'), gb = e.target.closest('button[data-grp]'); if (b) fade(() => showSub(pid, +b.dataset.sub, true)); else if (gb) fade(() => showSub(pid, EXG[+gb.dataset.grp][1][0], true)); });
  showSub(pid, 0, false);
 });
 function showSub(pid, k, user) {
  const panel = document.getElementById(pid), nav = document.querySelector(`.subnav[data-panel="${pid}"]`);
- nav.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', +b.dataset.sub === k));
+ nav.querySelectorAll('button[data-sub]').forEach(b => b.setAttribute('aria-selected', +b.dataset.sub === k));
+ if (pid === 'exec') { const gi = exGrp(k); nav.querySelectorAll('button[data-grp]').forEach(b => b.setAttribute('aria-selected', +b.dataset.grp === gi)); nav.querySelectorAll('.il button').forEach(b => { b.hidden = +b.dataset.g !== gi; }); }
  panel.querySelectorAll('[data-sub]').forEach(c => { if (c.parentElement === panel) c.hidden = +c.dataset.sub !== k; });
  if (user) { const ph0 = panel.querySelector('.ph') || panel.firstElementChild, top = ph0.getBoundingClientRect().top + scrollY - stickH() - 8; if (scrollY > top) window.scrollTo({top, behavior:'instant'}); }
 }
@@ -3343,7 +3657,7 @@ function openEvidence(t) {
  dlg.classList.add('wide');
  openDlg(`<p class="eyebrow">${esc(grp)} · evidence</p><h3 id="dlg-title">${esc(title)}</h3><div class="evidence">${html}</div><p style="margin-top:14px"><button class="linkbtn" data-go="${tab}" data-sub="${subIdx < 0 ? 0 : subIdx}">Open this in the ${esc(grp)} tab</button></p>`, t);
 }
-$('#index-btn').addEventListener('click', e => { e.stopPropagation(); const mk = list => list.map(([pid, name]) => { const g = GROUPS.findIndex(x => x[0] === pid) + 1; return `<div class="ixg"><button class="ixh" data-go="${pid}" data-sub="0">${g ? '<b>' + g + '</b>' : ''}${esc(name)}</button><ol>${SUBS[pid].map((sb, k) => `<li><button data-go="${pid}" data-sub="${k}"><span>${subNo(pid, k)}</span>${esc(sb[0])}</button></li>`).join('')}</ol></div>`; }).join('');
+$('#index-btn').addEventListener('click', e => { e.stopPropagation(); const mk = list => list.map(([pid, name]) => { const g = GROUPS.findIndex(x => x[0] === pid) + 1; return `<div class="ixg"><button class="ixh" data-go="${pid}" data-sub="0">${g ? '<b>' + g + '</b>' : ''}${esc(name)}</button><ol>${pid === 'exec' ? EXG.map((g, gi) => `<li class="ixgl">${gi === EXG.length - 1 ? 'Next' : gi + 1 + '.'} ${esc(g[0])}</li>` + g[1].map(k => `<li><button data-go="exec" data-sub="${k}"><span>${subNo('exec', k)}</span>${esc(SUBS.exec[k][0])}</button></li>`).join('')).join('') : SUBS[pid].map((sb, k) => `<li><button data-go="${pid}" data-sub="${k}"><span>${subNo(pid, k)}</span>${esc(sb[0])}</button></li>`).join('')}</ol></div>`; }).join('');
  openDlg(`<p class="eyebrow">Index</p><h3 id="dlg-title">Everything in this work sample</h3><div class="ixmain"><h4>Executive</h4><div class="ixgrid">${mk([['exec', 'Executive']])}</div></div><div class="ixmain"><h4>Full report</h4><div class="ixgrid">${mk([['overview', 'Overview']].concat(GROUPS.map(g => [g[0], g[1]]), [['report', 'Printable report']]))}</div></div>`, $('#index-btn')); dlg.classList.add('wide'); });
 
 /* ================= TABS ================= */
@@ -3377,6 +3691,7 @@ const ddHide = () => { DD.hidden = true; };
 function ddShow(tab) {
  const r = tab.getBoundingClientRect();
  if (tab.dataset.main === 'full') DD.innerHTML = [['overview', 'Overview']].concat(GROUPS.map(g => [g[0], g[1]]), [['report', 'Printable report']]).map(([pid, name]) => { const g = GROUPS.findIndex(x => x[0] === pid) + 1; return `<button data-pid="${pid}" data-k="0"><b>${g || ''}</b>${esc(name)}</button>`; }).join('');
+ else if (tab.getAttribute('aria-controls') === 'exec') DD.innerHTML = EXG.map((g, gi) => `<span class="ddg">${gi === EXG.length - 1 ? 'Next' : gi + 1 + '.'} ${esc(g[0])}</span>` + g[1].map(k => `<button data-pid="exec" data-k="${k}"><b>${subNo('exec', k)}</b>${esc(SUBS.exec[k][0])}</button>`).join('')).join('');
  else { const pid = tab.getAttribute('aria-controls'); DD.innerHTML = SUBS[pid].map((sb, k) => `<button data-pid="${pid}" data-k="${k}"><b>${subNo(pid, k)}</b>${esc(sb[0])}</button>`).join(''); }
  DD.style.left = Math.max(8, Math.min(r.left, innerWidth - 256)) + 'px'; DD.style.top = r.bottom + 'px'; DD.hidden = false;
 }
